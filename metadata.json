@@ -1,0 +1,6 @@
+{
+  "name": "SpellingRobot",
+  "description": "An interactive, playful spelling buddy for children equipped with customized tests, parental progress monitoring, and results reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
